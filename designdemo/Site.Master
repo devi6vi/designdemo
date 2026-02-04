@@ -1,0 +1,20 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="LoginDemo.SiteMaster" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>My Company</title>
+</head>
+<body>
+    <form runat="server">
+
+        <div style="background-color:#f3f3f3; padding:15px;">
+            <asp:Image ID="Image1" runat="server" ImageUrl="~/Images/logo.png" Height="20px" />
+            <asp:Label ID="Label1" runat="server" Text=" My Company" Font-Size="20px"></asp:Label>
+        </div>
+
+        <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+
+    </form>
+</body>
+</html>
